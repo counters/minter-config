@@ -1,0 +1,5 @@
+minter:
+  urlapi: https://api-minter.mnst.club/v2
+wallet:
+  # chain_id: 1
+  seed_phrase: one two .... # this SECRET !!!
